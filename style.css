@@ -1,12 +1,36 @@
+/* ==========================================================
+   Design tokens
+   One place to change the look of the whole page.
+   Use these variables below instead of raw values.
+   ========================================================== */
+:root {
+  /* Colors */
+  --color-bg: #ffe4ec;          /* page background (pink) */
+  --color-surface: #fff;        /* cards */
+  --color-text: #24292f;        /* main text */
+  --color-text-muted: #57606a;  /* secondary text, like dates */
+  --color-border: #d0d7de;      /* card outlines */
+  --color-link: #0969da;        /* links */
+
+  /* Spacing (smallest to largest) */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.35rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.25rem;
+  --space-xl: 1.5rem;
+  --space-2xl: 3rem;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  padding: 3rem 1.25rem;
-  color: #24292f;
-  background: #ffe4ec;
+  padding: var(--space-2xl) var(--space-lg);
+  color: var(--color-text);
+  background: var(--color-bg);
   font: 16px/1.5 system-ui, sans-serif;
 }
 
@@ -16,26 +40,26 @@ main {
 }
 
 h1 {
-  margin-bottom: 0.25rem;
+  margin-bottom: var(--space-2xs);
 }
 
 .repository-list {
   display: grid;
-  gap: 0.75rem;
-  margin: 1.5rem 0 0;
+  gap: var(--space-sm);
+  margin: var(--space-xl) 0 0;
   padding: 0;
   list-style: none;
 }
 
 .repository {
-  padding: 1rem 1.25rem;
-  background: #fff;
-  border: 1px solid #d0d7de;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: 0.5rem;
 }
 
 .repository a {
-  color: #0969da;
+  color: var(--color-link);
   font-weight: 600;
   text-decoration: none;
 }
@@ -45,10 +69,10 @@ h1 {
 }
 
 .repository p {
-  margin: 0.35rem 0;
+  margin: var(--space-xs) 0;
 }
 
 .repository time {
-  color: #57606a;
+  color: var(--color-text-muted);
   font-size: 0.875rem;
 }
